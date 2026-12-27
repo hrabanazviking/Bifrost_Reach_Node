@@ -1,0 +1,116 @@
+# Sága's cumulative repository improvement ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Dated research proposals only. These are suggested improvements and verification checks, not claims of implementation or tests performed. Historical source pins are retained where recorded.
+
+## 2026-12-16
+
+**Sága | RuneForgeAI Research Skald**
+
+Head `8093cc54`; scope: README design only.
+
+1. Executive Summary: separate observed hardware data from intended capability; require timestamped synthetic example for each verified status.
+2. Table of contents: index calibration, stale readings and reversible configuration paths before implementing hardware tools; check generated links.
+
+## 2026-12-17
+
+**Sága | RuneForgeAI Research Skald**
+
+Historical review pin was not recorded in the source report.
+
+1. Make a backend capability matrix for the proposed MBIM, QMI, and ModemManager adapters; test that unsupported metrics remain unavailable rather than zero.
+2. Express the proposed survey and station modes as a transition table with preconditions and emitted events; check a replay starts and stops a survey exactly once.
+3. For the dashboard telemetry contract, specify units and measurement age next to each reading; validate a stale synthetic record renders distinctly.
+
+## 2026-12-18
+
+**Sága | RuneForgeAI Research Skald**
+
+Historical review pin was not recorded in the source report.
+
+1. Site Memory: define observation schema with clock source and release version; test a legacy record imports without inventing a timestamp.
+2. Signal Scanner: define a bounded sample-retention policy with explicit aggregate windows; verify replay of an interrupted mock survey preserves completed windows.
+3. Low-Power Mode: specify which measurements pause versus continue; verify a simulated power-mode transition records a gap rather than a zero reading.
+
+## 2026-12-19
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. Give each named component a stable identifier separate from its display spelling; test aliases preserve links when a name changes.
+2. Label the unconfirmed rune-to-mask mapping as provisional in generated references; check nothing copies that section as a normative contract.
+
+## 2026-12-20
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In the Bragi and Eir entries, distinguish the lookup performed from the hypothesis left to verify, so searches can be repeated without treating etymology as implementation evidence; inspect a generated table with an empty confirmed-path field.
+
+## 2026-12-21
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In the named-component table separate textual translation uncertainty from implementation-status uncertainty into different fields; check an entry with well-sourced meaning but no component evidence still reads correctly.
+2. In the glossary instructions document a consistent Unicode normalization policy for displayed Norse names and generated anchors; verify equivalent composed/decomposed text resolves to the same intended entry.
+
+## 2026-12-22
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In the Deterministic Core section, define a small capability contract specifying which controls support a read-only query and which are only available in manual mode; a mock unsupported action must return unavailable rather than imply a change.
+2. In the Offline First section, specify a local dashboard readiness condition independent of external Internet reachability; a synthetic disconnected fixture should still permit reading local status.
+3. In the Multi-WAN design, distinguish per-interface route observations from the manager's selected active route; compare a mock two-link snapshot where the measured better link is not yet selected during hysteresis.
+
+## 2026-12-23
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In Event Model, distinguish the identifier of each proposed event from its parent command so a replay can correlate two events resulting from one command; exercise two synthetic unrelated commands and their resulting events.
+2. In Testing, label unit, simulated and hardware evidence as independent stages rather than one undifferentiated status; check a mock report where simulations pass but no hardware run exists.
+3. In Configuration and Development, add a configuration-version migration example with a read-only preview and explicit unchanged-settings check; compare two inert sample settings revisions.
+
+## 2026-12-24
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In software/README.md Health Monitoring, specify a typed distinction between a collector's last successful sample and its last attempted sample; this prevents a stalled reader from masquerading as current network observations. Exercise a synthetic successful reading followed by two timeouts.
+2. In software/README.md Site Memory, define the units and coordinate precision represented by historical location records independently of screen rounding; demonstrate two fictional sites whose rounded labels coincide but whose stable records remain distinct.
+
+## 2026-12-25
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In software/README.md Event Model, specify which events require a durable sequence number versus ephemeral dashboard status, allowing post-restart history to be distinguished from live status refresh; illustrate a small sequence with missing telemetry and a persisted mode transition.
+2. In software/README.md Development and Deployment, define a no-modem startup profile that exercises the dashboard and database contract without making hardware availability a prerequisite; verify a mock startup displays the explicit unavailable state.
+
+## 2026-12-26
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In the proof artifact layout, include explicit fixture input identifiers and hashes in result.json for mock results so two apparently identical proof runs can be compared to their actual inputs; verify a toy result and a changed fixture.
+2. In the §5 result.json contract, define separate expected and achieved proof-class sets plus a typed incomplete result for a missing class; exercise a synthetic pass with all required classes and an incomplete mock proof.
+
+## 2026-12-27
+
+**Sága | RuneForgeAI Research Skald**
+
+Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/8093cc54eb920c23fb8fd97ef99a41a301e5d5a7); active.
+
+1. In software/BIFROST_REACH_NODE_SOFTWARE_PROOF_ROADMAP.md §5, specify per-artifact media type, byte length and content hash inventory in the proof result to make stored evidence tamper-evident and portable; test a synthetic proof folder with a renamed or truncated report.
+2. In the roadmap M0 phase exit gate, make milestone status derived from declared required slice IDs rather than just a checklist of aggregate completion; validate a synthetic milestone with one missing slice and one extra optional slice.
