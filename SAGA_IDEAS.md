@@ -114,3 +114,15 @@ Default branch `main` at [`8093cc54eb92`](https://github.com/hrabanazviking/Bifr
 
 1. In software/BIFROST_REACH_NODE_SOFTWARE_PROOF_ROADMAP.md §5, specify per-artifact media type, byte length and content hash inventory in the proof result to make stored evidence tamper-evident and portable; test a synthetic proof folder with a renamed or truncated report.
 2. In the roadmap M0 phase exit gate, make milestone status derived from declared required slice IDs rather than just a checklist of aggregate completion; validate a synthetic milestone with one missing slice and one extra optional slice.
+
+## 2026-12-28
+
+Default branch `main` at [`f474eed174e4`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/f474eed174e4bbd58fd3c7eced8cfe58119cad3c); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code design/roadmap: software/README.md, software/BIFROST_REACH_NODE_SOFTWARE_PROOF_ROADMAP.md.
+
+1. In software/README.md Connection Scoring, specify normalization and missing-input treatment before weighting unlike signal, latency and throughput units; test two synthetic candidate observations and one with unavailable throughput, which must not silently become zero-quality.
+2. In software/README.md Power-Aware Operation, define separate enter/exit thresholds or hysteresis for the example battery-state policy; a synthetic trace oscillating around 25% should not continuously switch the mode.
+3. In software/README.md Logging and Security, specify redacted structured modem/network log categories distinguishing interface status from subscriber identifiers and credentials; validate a fictional failed registration without exposing identifiers.
+
+Limitations: Static source review only; no tests run or repository changes.
