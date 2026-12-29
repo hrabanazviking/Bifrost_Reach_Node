@@ -126,3 +126,15 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code desi
 3. In software/README.md Logging and Security, specify redacted structured modem/network log categories distinguishing interface status from subscriber identifiers and credentials; validate a fictional failed registration without exposing identifiers.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+## 2026-12-29
+
+Default branch `main` at [`f8355b7003bc`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/f8355b7003bc7fdfa30f65a06e5e83ff0064908a); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code software design: software/README.md, operating modes and Site Memory..
+
+1. In software/README.md Site Memory, version observation records so later score-policy changes cannot reinterpret historical measurements as already recomputed; compare old and new scoring policy fixtures.
+2. In software/README.md Operating Modes, specify whether a pending survey can be suspended and resumed on a mode transition or must be abandoned, with stale observations labelled; check a synthetic station-to-survey-to-station sequence.
+3. In software/README.md Event Model, distinguish event occurrence time from receipt time so delayed telemetry is not silently presented as live; verify a synthetic delayed reading.
+
+Limitations: Static source review only; no tests run or repository changes.
