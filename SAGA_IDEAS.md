@@ -138,3 +138,23 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code soft
 3. In software/README.md Event Model, distinguish event occurrence time from receipt time so delayed telemetry is not silently presented as live; verify a synthetic delayed reading.
 
 Limitations: Static source review only; no tests run or repository changes.
+
+
+## 2026-12-30
+
+Default branch `main` at [`686393ac34d4`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/686393ac34d4fb17b5a63d3de4c98c20479c9cb0); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code design: software/README.md Rotator Safety, Multi-WAN, Configuration; cumulative ledger
+
+1. **software/README.md Signal Scanning** — Define a required minimum valid observation count before computing a survey winner
+   - Payoff: Prevents conclusion from an under-sampled candidate
+   - Check: Mock one valid candidate with only one sample and two fully sampled candidates.
+2. **software/README.md GPS and Location Awareness** — Specify distinct last-known location versus current fix confidence in site selection
+   - Payoff: Avoids treating stale location as a new survey site
+   - Check: Synthetic lost-fix and recovered-fix sequence.
+3. **software/README.md Rotator Safety** — Specify interrupted positioning recovery based on reobserved position rather than last commanded target
+   - Payoff: Avoids assuming that command equals motion
+   - Check: Mock an interrupted move and restart with differing positions.
+
+Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
+
