@@ -158,3 +158,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code desi
 
 Coverage note: Static source review only; no executions or writes. Fewer than ten distinct new proposals supported by this sample; not exhaustive.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`342e71d0f8f0`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/342e71d0f8f051b339b1369dedb0694c1fbe9867); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **software/README.md Multi-WAN** — Specify whether a failback decision requires sustained link readiness versus single successful health poll
+   - Payoff: Avoids route flapping during recovery
+   - Check: Simulate recovery with alternating failures and successes.
+2. **software/README.md Health Monitoring** — Differentiate diagnostic freshness by component and define one stale flag per subsystems
+   - Payoff: Avoids marking dashboard entirely healthy from partial evidence
+   - Check: Mock stale modem, fresh power and unknown positioning.
+3. **software/README.md Suggested Database Schema** — Specify retention policy for raw survey observations independent of aggregated site history
+   - Payoff: Makes storage growth bounded without losing summaries
+   - Check: Simulate retention boundary with old raw and summary records.
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
