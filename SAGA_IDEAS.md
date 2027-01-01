@@ -177,3 +177,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Simulate retention boundary with old raw and summary records.
 
 Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`91ef238a6fdf`](https://github.com/hrabanazviking/Bifrost_Reach_Node/tree/91ef238a6fdfcc3566951f019cf80b153c62ec78); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **software/README.md Site Memory** — Survey candidate history: Document canonical record links between an interrupted scan and a subsequent fresh scan rather than overwriting both
+   - Payoff: Keeps historical candidate comparisons meaningful
+   - Check: Use a toy dataset with three old and two new measurements..
+2. **software/README.md Connection Scoring** — Missing metric coverage: Publish score coverage separately from numerical ranking when optional throughput measures are absent
+   - Payoff: Avoids comparing scores without knowing inputs
+   - Check: Compare otherwise identical complete and partial synthetic scorecards..
+3. **software/README.md Signal Metrics** — Unit-tagged metric samples: Define units and quantization metadata at acquisition boundary
+   - Payoff: Makes comparisons across different modem reports auditable
+   - Check: Normalize synthetic readings with two documented unit conventions..
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
